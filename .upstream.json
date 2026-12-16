@@ -1,8 +1,8 @@
 {
-  "comfyui": "v0.49.1",
-  "manager": "07b89ca515c29a2ee1f2fb735b96f9402430f76e",
+  "comfyui": "v0.49.2",
+  "manager": "1df51049cbdd60395f0668954008e1e883fd8b06",
   "cuda_base": "13.2",
-  "version": "1.0.248",
+  "version": "1.0.249",
   "last_changed": {
     "comfyui": false,
     "manager": false,
